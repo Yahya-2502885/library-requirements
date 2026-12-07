@@ -12,7 +12,7 @@
 
 |---|---|---|---|---|
 
-| 0.1 | 07-Dec-2026 | Yahya Anjum | | Initial draft of 13 requirements |
+| 1.0 | 07-Dec-2026 | Yahya Anjum | Instructor | Baseline version |
 
 
 
